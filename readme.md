@@ -6,18 +6,18 @@ A simple and user-friendly **Personal Expense Tracker** built with Python. This 
 
 ##  Features
 
-- ➕ Add new expenses
-- 📋 View all recorded expenses
-- 📊 View spending summary
-- 🗑️ Delete expenses
-- 📅 View current month's expenses
-- 📂 Category-wise spending analysis
-- 🥧 Pie chart visualization of expenses
-- 💾 SQLite database for data storage
+-  Add new expenses
+-  View all recorded expenses
+-  View spending summary
+-  Delete expenses
+-  View current month's expenses
+-  Category-wise spending analysis
+-  Pie chart visualization of expenses
+-  SQLite database for data storage
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Personal-Expense-Tracker/
@@ -33,7 +33,7 @@ Personal-Expense-Tracker/
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 - Python 3
 - SQLite3
@@ -42,7 +42,7 @@ Personal-Expense-Tracker/
 
 ---
 
-## 📦 Required Libraries
+##  Required Libraries
 
 Install the required libraries using pip.
 
@@ -54,7 +54,7 @@ SQLite and datetime come pre-installed with Python.
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 1. Clone the repository
 
@@ -76,7 +76,7 @@ python main.py
 
 ---
 
-## 📋 Menu Options
+##  Menu Options
 
 ```
 ------ Expense Tracker ------
@@ -91,7 +91,7 @@ python main.py
 
 ---
 
-## 📊 Summary Features
+##  Summary Features
 
 The application provides:
 
@@ -102,7 +102,7 @@ The application provides:
 
 ---
 
-## 🗄 Database
+##  Database
 
 The project uses **SQLite** database.
 
@@ -124,7 +124,7 @@ Columns:
 
 ---
 
-## 📈 Charts
+##  Charts
 
 The application generates a Pie Chart showing:
 
@@ -139,7 +139,7 @@ using **Matplotlib**.
 
 ---
 
-## 📷 Sample Workflow
+##  Sample Workflow
 
 ```
 Start Program
@@ -160,7 +160,7 @@ User Selects Option
 
 ---
 
-## 📚 Modules Description
+##  Modules Description
 
 ### main.py
 
@@ -191,7 +191,7 @@ Creates Pie Chart using Matplotlib.
 
 ---
 
-## 🎯 Future Improvements
+##  Future Improvements
 
 - GUI using Tkinter
 - User Login
@@ -206,7 +206,7 @@ Creates Pie Chart using Matplotlib.
 
 ---
 
-## 💡 Learning Outcomes
+##  Learning Outcomes
 
 This project demonstrates:
 
@@ -221,7 +221,7 @@ This project demonstrates:
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Muskan**
 
@@ -229,6 +229,6 @@ AI Application Developer Student
 
 ---
 
-## 📜 License
+##  License
 
 This project is developed for educational purposes and is free to use and modify.
