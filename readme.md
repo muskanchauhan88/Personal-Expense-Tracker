@@ -1,10 +1,10 @@
-# 💰 Personal Expense Tracker
+#  Personal Expense Tracker
 
 A simple and user-friendly **Personal Expense Tracker** built with Python. This application helps users record daily expenses, categorize spending, view summaries, and visualize expenses using charts.
 
 ---
 
-## 📌 Features
+##  Features
 
 - ➕ Add new expenses
 - 📋 View all recorded expenses
